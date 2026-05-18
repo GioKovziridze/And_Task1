@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/drawable_bg_circle_blue.xml.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/drawable/bg_circle_blue.xml"
+    },
+    {
+        "merged": "com.example.kovziridze_task1.app-merged_res-31:/layout_activity_payment.xml.flat",
+        "source": "com.example.kovziridze_task1.app-main-33:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/layout_activity_done.xml.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/layout/activity_done.xml"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/drawable_ferrari.jpg.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/drawable/ferrari.jpg"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/drawable_bmw.jpg.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/drawable/bmw.jpg"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/drawable_mercedes.jpg.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/drawable/mercedes.jpg"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/drawable_bg_rounded_gray.xml.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/drawable/bg_rounded_gray.xml"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/layout_activity_payment.xml.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/drawable_bg_blue_pill.xml.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/drawable/bg_blue_pill.xml"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/drawable_bg_circle_gray.xml.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/drawable/bg_circle_gray.xml"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/drawable_porsche.jpg.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/drawable/porsche.jpg"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/drawable_bg_pill.xml.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/drawable/bg_pill.xml"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-merged_res-31:/layout_item_car.xml.flat",
+        "source": "/Users/nikakovziridze/.gradle/daemon/8.2/com.example.kovziridze_task1.app-main-33:/layout/item_car.xml"
+    }
+]

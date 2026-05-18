@@ -1,0 +1,34 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color blue_primary
+color white
+drawable bg_blue_pill
+drawable bg_circle_blue
+drawable bg_circle_gray
+drawable bg_pill
+drawable bg_rounded_gray
+drawable bmw
+drawable ferrari
+drawable mercedes
+drawable porsche
+id btnGoFirst
+id btnPay
+id carImage
+id carName
+id carPrice
+id carsContainer
+id itemImage
+id itemName
+id itemPrice
+id radioExpress
+id radioStandard
+id totalAmount
+layout activity_done
+layout activity_main
+layout activity_payment
+layout item_car
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.CarShop
